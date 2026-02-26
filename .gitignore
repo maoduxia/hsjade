@@ -1,0 +1,10 @@
+
+# 忽略不需要的文件
+venv/
+__pycache__/
+*.pyc
+*.db
+*.log
+.DS_Store
+node_modules/
+

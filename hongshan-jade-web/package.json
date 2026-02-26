@@ -1,0 +1,9 @@
+{
+  "name": "hongshan-jade-web",
+  "version": "1.0.0",
+  "description": "红山玉器鉴定系统 - 前端",
+  "scripts": {
+    "start": "python3 -m http.server 3000 --directory public",
+    "dev": "python3 -m http.server 3000 --directory public"
+  }
+}
